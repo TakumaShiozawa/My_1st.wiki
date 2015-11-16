@@ -1,3 +1,3 @@
 ## 1323009　MyPage
 
-![TEST](images/test.png)
+![TEST](image/test.png)
