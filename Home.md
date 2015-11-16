@@ -1,3 +1,3 @@
 ## 1323009　MyPage
 
-![TEST](https://github.com/TakumaShiozawa/My_1st/wiki/image.test.png)
+![TEST](wiki/image/test.png)
